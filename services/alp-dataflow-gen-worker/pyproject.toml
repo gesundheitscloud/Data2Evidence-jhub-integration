@@ -4,7 +4,7 @@ version = "0.1.0"
 description = "Prefect process worker for D2E flow plugins"
 requires-python = "==3.12.*"
 dependencies = [
-    "prefect[docker]==3.6.10",
+    "prefect[docker]==3.6.28.dev2",
     # Undeclared prefect 3.6.x dependency: prefect/workers/base.py imports the
     # importlib_metadata backport, which opentelemetry-api>=1.43 no longer
     # provides transitively.
